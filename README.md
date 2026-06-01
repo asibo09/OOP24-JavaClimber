@@ -42,7 +42,7 @@ L’altezza raggiunta determina il punteggio effettuato dal giocatore: ad un'alt
 Il gioco si basa su un loop infinito dove la difficoltà aumenta man mano che si scala la vetta. 
 - **Movimento:** Uso di frecce direzionali per muoversi orizzontalmente.
 - **Shop:** Possibilità di raccogliere monete durante il gioco per sbloccare nuove skin e potenziamenti dal negozio.
-- **Inventario** Possibilità di gestire il proprio inventario per equipaggiare la propria skin preferita e attivare i power-up prima di iniziare una nuova partita.
+- **Inventario:** Possibilità di gestire il proprio inventario per equipaggiare la propria skin preferita e attivare i power-up prima di iniziare una nuova partita.
 
 ## 👥 Contributori
 - **Aresu Marco**
